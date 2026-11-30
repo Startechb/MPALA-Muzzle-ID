@@ -1,0 +1,4 @@
+jpeg_quality,mean_photo_KB,muzzle_detected,rank1_accuracy
+100,861.3,0.971,0.768
+50,128.6,0.971,0.771
+25,84.2,0.968,0.731

@@ -1,0 +1,17 @@
+{
+  "model": "E6_vgg16bn_WCE+triplet",
+  "threshold": 0.36440375447273254,
+  "k_enroll": 3,
+  "crop_pad": 0.1,
+  "crop_size": 300,
+  "enhance": true,
+  "clahe_clip": 2.0,
+  "clahe_tiles": [
+    8,
+    8
+  ],
+  "sharpen_sigma": 1.5,
+  "sharpen_amount": 1.0,
+  "yolo_conf": 0.25,
+  "yolo_imgsz": 640
+}

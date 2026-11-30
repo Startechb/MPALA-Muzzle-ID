@@ -1,0 +1,6 @@
+experiment,best_epoch,params_M,val_rank1,test_rank1_1shot,test_rank1_3shot,test_rank1_std,test_rank5,test_auc,test_eer,worst10pct_cows_rank1,test_rank1_5shot,train_minutes
+E1_resnet50_CE,18,23.8,0.784,0.551,0.688,0.017,0.871,0.95,0.121,0.31,0.725,16.2
+E2_resnet50_WCE,12,23.8,0.77,0.548,0.689,0.013,0.877,0.956,0.109,0.311,0.721,16.2
+E3_resnet50_WCE_heavyaug,21,23.8,0.807,0.596,0.728,0.015,0.89,0.955,0.111,0.359,0.766,16.9
+E5_resnet50_WCE+triplet,10,23.8,0.815,0.603,0.738,0.012,0.902,0.962,0.109,0.382,0.773,16.9
+E6_vgg16bn_WCE+triplet,12,14.8,0.82,0.627,0.775,0.019,0.93,0.975,0.086,0.424,0.795,29.0

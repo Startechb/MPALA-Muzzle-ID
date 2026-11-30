@@ -1,0 +1,14 @@
+# secrets — never commit API keys
+.env
+*.key
+secrets*.json
+# dataset & caches (download from Roboflow instead)
+Muzzle-Annotation-*/
+data/
+cache/
+crops/
+runs/
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

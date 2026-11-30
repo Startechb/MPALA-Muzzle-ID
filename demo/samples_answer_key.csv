@@ -1,0 +1,21 @@
+file,true_cow,expected
+sample_01.jpg,007,match 007
+sample_02.jpg,015,match 015
+sample_03.jpg,017,match 017
+sample_04.jpg,020,match 020
+sample_05.jpg,024,match 024
+sample_06.jpg,032,match 032
+sample_07.jpg,036,match 036
+sample_08.jpg,037,match 037
+sample_09.jpg,038,match 038
+sample_10.jpg,043,match 043
+sample_11.jpg,046,match 046
+sample_12.jpg,049,match 049
+sample_13.jpg,051,match 051
+sample_14.jpg,061,match 061
+sample_15.jpg,067,match 067
+sample_16.jpg,080,match 080
+sample_17.jpg,M53,UNKNOWN (not enrolled)
+sample_18.jpg,M11,UNKNOWN (not enrolled)
+sample_19.jpg,M79,UNKNOWN (not enrolled)
+sample_20.jpg,M128,UNKNOWN (not enrolled)

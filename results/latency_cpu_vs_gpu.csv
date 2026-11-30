@@ -1,0 +1,3 @@
+device,embedding_model_ms,yolo_detection_ms,end_to_end_ms,model_load_ms,yolo_load_ms
+CPU,413.7,112.3,547.3,1841.0,336.0
+CUDA,28.3,19.9,60.7,1862.0,186.0
